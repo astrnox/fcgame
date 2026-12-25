@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#070b18">
 <title>TRAE LAND 2026 · 王牌玩家的年度游戏卡带</title>
-<meta name="description" content="趴在坟头吓鬼的 TRAE LAND 2026 年度游戏卡带：2208 次请求、77 亿 Token、超越 99.40% 的玩家。">
+<meta name="description" content="趴在坟头吓鬼的 TRAE LAND 2026 年度游戏卡带：2208 次请求、77 亿 Token、超越 99.40% 的玩家；以及一个高中生用 TRAE 做给高中生的生物学习平台 TATABOX。">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%230d1330'/%3E%3Crect x='3' y='4' width='10' height='8' fill='%23f4c95d'/%3E%3Crect x='5' y='6' width='2' height='2' fill='%237ff5dc'/%3E%3Crect x='9' y='6' width='2' height='2' fill='%237ff5dc'/%3E%3C/svg%3E">
 <style>
   :root {
@@ -718,6 +718,18 @@
     color: var(--gold);
   }
 
+  .story-note {
+    margin: 16px 0 0;
+    padding: 12px 14px;
+    border-left: 3px solid var(--gold);
+    border-radius: 0 10px 10px 0;
+    background: rgba(244, 201, 93, .06);
+    font-size: 12.5px;
+    line-height: 1.85;
+    color: #d7d2c2;
+  }
+  .story-note b { color: var(--gold); font-weight: 700; }
+
   .score-strip {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -988,6 +1000,22 @@
   .ghost-btn:hover { border-color: rgba(244, 201, 93, .5); color: var(--gold); }
   .ghost-btn:focus-visible, .hud-right button:focus-visible { outline: 2px solid var(--mint); outline-offset: 2px; }
 
+  @media (max-height: 760px) {
+    .hero {
+      justify-content: flex-start;
+      padding-top: 56px;
+      padding-bottom: 44px;
+    }
+    .hero-robot {
+      width: min(56vw, 210px);
+      margin-top: 6px;
+    }
+    .hero-title { font-size: clamp(54px, 16vw, 84px); }
+    .hero-sub { margin: 10px 0 18px; }
+    .hero-hint { margin-top: 12px; }
+    .scroll-cue { display: none; }
+  }
+
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
     *, *::before, *::after {
@@ -1085,77 +1113,78 @@
   <section class="section" id="stages" aria-labelledby="stagesLabel">
     <div class="stage-tag"><span id="stagesLabel">STAGE 03</span> <b>//</b> 2026 关卡回顾</div>
     <h2 class="section-title">这一年，你通关的四个关卡</h2>
-    <p class="section-lead">项目：FCGame —— 一台装进浏览器的 FC/NES 模拟器。<br>基于 JSNES 二次开发，纯静态、无后端、无构建系统。</p>
+    <p class="section-lead">项目：TATABOX —— 一个高中生做给高中生的生物学习平台。<br>2026.08.09 建仓，纯静态前端，已上线 tatabox.cc.cd。</p>
 
     <ol class="timeline">
-      <li class="level reveal" style="--accent:#ff6b6b">
-        <div class="level-top">
-          <svg class="lv-icon" viewBox="0 0 16 16" aria-hidden="true"><g fill="currentColor"><rect x="6" y="1" width="4" height="1"/><rect x="5" y="2" width="6" height="2"/><rect x="2" y="4" width="2" height="1"/><rect x="12" y="4" width="2" height="1"/><rect x="4" y="4" width="8" height="7"/><rect x="1" y="6" width="2" height="1"/><rect x="13" y="6" width="2" height="1"/><rect x="1" y="9" width="2" height="1"/><rect x="13" y="9" width="2" height="1"/><rect x="5" y="11" width="2" height="2"/><rect x="9" y="11" width="2" height="2"/><rect x="6" y="6" width="1" height="1" fill="#0d1330"/><rect x="9" y="6" width="1" height="1" fill="#0d1330"/></g></svg>
-          <span>STAGE 1-1</span>
-          <span class="level-date">2026.03.19</span>
-        </div>
-        <h3>BUG 清除战 <span class="clear">CLEAR</span></h3>
-        <ul>
-          <li>修掉 #3 横屏下看不到游戏选择和按钮</li>
-          <li>修掉 #4 选完游戏却卡在加载，失败不再误启动</li>
-          <li>修掉 #7 双人模式 P2 方向键失灵</li>
-          <li>顺手清零 TD-001 ~ TD-004 四项技术债</li>
-        </ul>
-        <div class="level-tags"><span>bugfix ×3</span><span>tech-debt ×4</span></div>
-      </li>
-
-      <li class="level reveal" style="--accent:#72f1d4;--d:70ms">
+      <li class="level reveal" style="--accent:#72f1d4">
         <div class="level-top">
           <svg class="lv-icon" viewBox="0 0 16 16" aria-hidden="true"><g fill="currentColor"><rect x="3" y="1" width="10" height="2"/><rect x="2" y="3" width="12" height="5"/><rect x="3" y="8" width="10" height="3"/><rect x="5" y="11" width="6" height="2"/><rect x="7" y="13" width="2" height="2"/><rect x="6" y="4" width="2" height="2" fill="#0d1330"/><rect x="8" y="6" width="2" height="2" fill="#0d1330"/></g></svg>
-          <span>STAGE 1-2</span>
-          <span class="level-date">2026.03.31</span>
+          <span>STAGE 2-1</span>
+          <span class="level-date">2026.08.09</span>
         </div>
-        <h3>版权体检 <span class="clear">CLEAR</span></h3>
+        <h3>从零开局：把题库装进浏览器 <span class="clear">CLEAR</span></h3>
         <ul>
-          <li>67 个来源不明的 ROM 全部下架</li>
-          <li>只保留可核验授权的 Homebrew 白名单</li>
-          <li>新增「本地导入 ROM」：合法持有，也能玩</li>
+          <li>一个网站搞定「联赛备考 + 高考模拟」</li>
+          <li>题库从 0 扩到 3713 道，覆盖 80 个生物主题</li>
+          <li>11 个数据源：联赛真题、IBO 真题、四川初赛、每日联赛……</li>
         </ul>
-        <div class="level-tags"><span>67 → 0</span><span>合规白名单</span><span>本地导入</span></div>
+        <div class="level-tags"><span>3713 题</span><span>80 主题</span><span>11 数据源</span></div>
       </li>
 
-      <li class="level reveal" style="--accent:#f4c95d;--d:140ms">
+      <li class="level reveal" style="--accent:#f4c95d;--d:70ms">
+        <div class="level-top">
+          <svg class="lv-icon" viewBox="0 0 16 16" aria-hidden="true"><g fill="currentColor"><rect x="7" y="1" width="2" height="2"/><rect x="5" y="3" width="6" height="2"/><rect x="3" y="5" width="10" height="2"/><rect x="4" y="7" width="8" height="2"/><rect x="5" y="9" width="6" height="2"/><rect x="3" y="11" width="3" height="2"/><rect x="10" y="11" width="3" height="2"/><rect x="4" y="13" width="8" height="2"/></g></svg>
+          <span>STAGE 2-2</span>
+          <span class="level-date">让刷题变聪明</span>
+        </div>
+        <h3>给刷题装上算法大脑 <span class="clear">CLEAR</span></h3>
+        <ul>
+          <li>FSRS 间隔重复 + 智能错题本：答错自动建卡</li>
+          <li>IRT（3PL）+ BKT 能力诊断：找到真正的薄弱点</li>
+          <li>拍照搜题：Tesseract 本地识别 + 多模态大模型双层兜底</li>
+        </ul>
+        <div class="level-tags"><span>FSRS</span><span>IRT + BKT</span><span>OCR</span></div>
+      </li>
+
+      <li class="level reveal" style="--accent:#ff6b6b;--d:140ms">
         <div class="level-top">
           <svg class="lv-icon" viewBox="0 0 16 16" aria-hidden="true"><g fill="currentColor"><rect x="2" y="1" width="12" height="14"/><rect x="4" y="3" width="8" height="5" fill="#0d1330"/><rect x="4" y="10" width="8" height="1" fill="#0d1330"/><rect x="4" y="12" width="5" height="1" fill="#0d1330"/></g></svg>
-          <span>STAGE 1-3</span>
-          <span class="level-date">2026.04.01</span>
+          <span>STAGE 2-3</span>
+          <span class="level-date">不止刷题</span>
         </div>
-        <h3>清单革命 <span class="clear">CLEAR</span></h3>
+        <h3>知识图谱 v5.0 与一间虚拟实验室 <span class="clear">CLEAR</span></h3>
         <ul>
-          <li>干掉 index.html 里的硬编码 ROM 列表</li>
-          <li>改为读取 roms/index.json 动态加载</li>
-          <li>GitHub Actions 自动同步 runtime-assets 分支</li>
+          <li>80 个考点 + 401 条百科词条 + 词云视图</li>
+          <li>37 条考点演示视频、虚拟实验、3D 分子与基因组浏览器</li>
+          <li>错题打印、知识卡片、极简版、PWA 离线可用</li>
         </ul>
-        <div class="level-tags"><span>配置驱动</span><span>动态清单</span><span>CI 同步</span></div>
+        <div class="level-tags"><span>知识图谱</span><span>虚拟实验</span><span>PWA</span></div>
       </li>
 
       <li class="level reveal" style="--accent:#8fa8ff;--d:210ms">
         <div class="level-top">
-          <svg class="lv-icon" viewBox="0 0 16 16" aria-hidden="true"><g fill="currentColor"><rect x="7" y="1" width="2" height="2"/><rect x="5" y="3" width="6" height="2"/><rect x="3" y="5" width="10" height="2"/><rect x="4" y="7" width="8" height="2"/><rect x="5" y="9" width="6" height="2"/><rect x="3" y="11" width="3" height="2"/><rect x="10" y="11" width="3" height="2"/><rect x="4" y="13" width="8" height="2"/></g></svg>
-          <span>STAGE 1-4</span>
+          <svg class="lv-icon" viewBox="0 0 16 16" aria-hidden="true"><g fill="currentColor"><rect x="2" y="2" width="12" height="2"/><rect x="2" y="6" width="12" height="2"/><rect x="2" y="10" width="8" height="2"/><rect x="2" y="13" width="5" height="2"/></g></svg>
+          <span>STAGE 2-4</span>
           <span class="level-date">2026 全年</span>
         </div>
-        <h3>全绿通关 <span class="clear">CLEAR</span></h3>
+        <h3>工程化通关 <span class="clear">CLEAR</span></h3>
         <ul>
-          <li>27 项自动化回归测试全部通过</li>
-          <li>6502 CPU / PPU / PAPU / 9 个可用 mapper</li>
-          <li>手机摇杆、Docker 部署，一个都不少</li>
+          <li>352 次提交，版本一路走到 v5.1.0</li>
+          <li>25 个 SQL 迁移：RLS、管理员 TOTP、幂等 RPC</li>
+          <li>npm test 门禁：ESLint + 设计审计 + 单测 + 烟雾测试</li>
         </ul>
-        <div class="level-tags"><span>27 tests</span><span>0 fail</span><span>9 mappers</span></div>
+        <div class="level-tags"><span>352 commits</span><span>v5.1.0</span><span>93 stars</span></div>
       </li>
     </ol>
 
     <div class="score-strip reveal">
-      <div><strong>67</strong><span>ROM 下架</span></div>
-      <div><strong>4</strong><span>技术债清零</span></div>
-      <div><strong>3</strong><span>Issue 关闭</span></div>
-      <div><strong>27</strong><span>测试全绿</span></div>
+      <div><strong>3713</strong><span>道题</span></div>
+      <div><strong>80</strong><span>个主题</span></div>
+      <div><strong>93</strong><span>GitHub Stars</span></div>
+      <div><strong>352</strong><span>次提交</span></div>
     </div>
+
+    <p class="story-note reveal">2026 的作品清单里，还有 Stronghold-Protocol（1–4 人联机同人塔防）、FCGame（FC/NES 模拟器）、AI Passport（ESP32-C3 固件）……<br><b>作者是一名高中生</b>，学业较忙，但每条建议都会认真读。</p>
   </section>
 
   <!-- ============ GAME ============ -->
@@ -1480,11 +1509,11 @@
     canvas.height = SIZE * dpr;
     var ctx = canvas.getContext('2d');
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    drawTrabot(ctx, 220, 88, 9.4, { blink: 1 });
-    drawStar(ctx, 52, 96, 8, 'rgba(255,255,255,.5)');
-    drawStar(ctx, 392, 132, 6, 'rgba(255,255,255,.42)');
-    drawStar(ctx, 380, 340, 7, 'rgba(255,255,255,.4)');
-    drawStar(ctx, 66, 318, 5, 'rgba(255,255,255,.4)');
+    drawTrabot(ctx, 220, 58, 11.2, { blink: 1 });
+    drawStar(ctx, 46, 86, 8, 'rgba(255,255,255,.5)');
+    drawStar(ctx, 394, 122, 6, 'rgba(255,255,255,.42)');
+    drawStar(ctx, 384, 344, 7, 'rgba(255,255,255,.4)');
+    drawStar(ctx, 58, 326, 5, 'rgba(255,255,255,.4)');
   })();
 
   /* ============================================================
